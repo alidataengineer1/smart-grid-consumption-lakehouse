@@ -1,0 +1,14 @@
+# Runtime (pandas twin runs anywhere; Spark twin needs a JVM + Delta)
+pandas>=2.0
+matplotlib>=3.6
+
+# Tests use the standard library only (python -m unittest discover -s tests)
+# Optional, for running the same tests under pytest:
+# pytest>=7.0
+
+# Production Spark twin (cluster only, not needed for the local demo):
+# pyspark>=3.5
+# delta-spark>=3.0
+
+# Airflow DAG (scheduler only, not needed for the local demo):
+# apache-airflow>=2.8
